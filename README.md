@@ -7,7 +7,15 @@ This project focuses on building a **Heart Attack Prediction Model** using the *
 The model predicts the likelihood of heart attack based on various health-related and lifestyle features such as age, blood pressure, cholesterol level, heart rate, BMI, smoking habits, and physical activity.
 
 It demonstrates the complete machine learning workflow, including data preprocessing, feature scaling, model training, hyperparameter tuning, and model evaluation.
+## 📸 Model Output & Prediction Results
 
+### 1. No Heart Disease Prediction
+
+![No Heart Disease](images/no_heart_disease.png)
+
+### 2. Heart Disease Prediction
+
+![Heart Disease](images/heart_disease.png)
 ## 🎯 Objectives
 
 - Build a machine learning classification model using KNN.
